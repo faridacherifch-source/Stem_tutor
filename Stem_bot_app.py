@@ -10,7 +10,6 @@ import gradio as gr
 from langchain_nvidia_ai_endpoints import ChatNVIDIA
 from google.colab import userdata
 import base64
-userdata.get('API')
 
 llm = ChatNVIDIA(
   model="nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
