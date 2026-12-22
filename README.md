@@ -9,3 +9,4 @@
 - try it live on hugging faces : https://huggingface.co/spaces/faridacherif/Stem_Tutor
 - you can paste the code into google collab for a temporary link
 - UPDATE: the bot can now see photos and understand them and you can uplaod them through gradio
+- Due to an issue on nvidia's part the AI returns an error when a request with an image is sent many other users reported the same error with multiple models it can still recieve normal text requests and respond them
