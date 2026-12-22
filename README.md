@@ -1,11 +1,11 @@
 # Stem_tutor
--physics , math and science ai bot made on google collab and made with an Nvidia model only answers physics , and science questions
--the bot is designed for purely academic purposes in STEM
--this ai bot was made with the assistance of claude ai and a course in basic python and llm prompting 
--bot was made using langchain on google collab
--open ai model imported from build nvidia
--model link:https://build.nvidia.com/openai/gpt-oss-20b(this was the old model i will leave it here incase anyone wants it)
--the new and current model link: https://build.nvidia.com/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
--try it live on hugging faces : https://huggingface.co/spaces/faridacherif/Stem_Tutor
--you can paste the code into google collab for a temporary link
--UPDATE: the bot can now see photos and understand them and you can uplaod them through gradio
+- physics , math and science ai bot made on google collab and made with an Nvidia model only answers physics , and science questions
+- the bot is designed for purely academic purposes in STEM
+- this ai bot was made with the assistance of claude ai and a course in basic python and llm prompting 
+- bot was made using langchain on google collab
+- Nvidia model imported from build nvidia
+- model link:https://build.nvidia.com/openai/gpt-oss-20b(this was the old model i will leave it here incase anyone wants it)
+- the new and current model link: https://build.nvidia.com/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
+- try it live on hugging faces : https://huggingface.co/spaces/faridacherif/Stem_Tutor
+- you can paste the code into google collab for a temporary link
+- UPDATE: the bot can now see photos and understand them and you can uplaod them through gradio
