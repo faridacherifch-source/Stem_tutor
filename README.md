@@ -4,7 +4,7 @@
 - this ai bot was made with the assistance of claude ai and a course in basic python and llm prompting 
 - bot was made using langchain on google collab
 - Nvidia model imported from build nvidia
-- model link: https://build.nvidia.com/openai/gpt-oss-20b (this was the old model i will leave it here incase anyone wants it)
+- model link (old open ai model ) : https://huggingface.co/openai/gpt-oss-20b
 - the new and current model link: https://build.nvidia.com/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning
 - try it live on hugging faces : https://huggingface.co/spaces/faridacherif/Stem_Tutor
 - you can paste the code into google collab for a temporary link
